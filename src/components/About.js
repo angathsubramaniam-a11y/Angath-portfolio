@@ -15,11 +15,13 @@ const About = () => {
           {/* Profile Image Placeholder */}
           <div className="flex justify-center">
             <div className="w-64 h-64 rounded-2xl bg-gradient-to-br from-primary to-accent p-1">
-              <div className="w-full h-full rounded-2xl bg-slate-800 flex items-center justify-center">
-                <svg className="w-24 h-24 text-slate-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1} d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
-                </svg>
-              </div>
+             <div className="w-full h-full rounded-2xl overflow-hidden">
+  <img
+    src={profileImg}
+    alt="Angath"
+    className="w-full h-full object-cover rounded-2xl"
+  />
+</div>
             </div>
           </div>
 
